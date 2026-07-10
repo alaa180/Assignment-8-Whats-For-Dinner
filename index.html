@@ -1,0 +1,537 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="imgs/favicon (1).png" />
+    <title>What's For Dinner</title>
+    <link href="./css/bootstrap.min.css" rel="stylesheet" />
+    <link href="./css/all.min.css" rel="stylesheet" />
+    <link href="./css/main.css" rel="stylesheet" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-md navbar-light bg-white shadow-sm">
+      <div class="container-fluid mx-3">
+        <a class="navbar-brand">
+          <div class="d-flex gap-3">
+            <span
+              style="height: 40px; width: 40px"
+              class="d-flex align-items-center justify-content-center main-color rounded-circle p-4"
+              ><i
+                class="fa-solid fa-utensils"
+                style="color: rgb(255, 255, 255)"
+              ></i>
+            </span>
+            <div>
+              <h1 class="fs-4 fw-bold mb-0">What's For Dinner</h1>
+              <p class="fs-6 text-muted mb-0">Your daily meal inspiration</p>
+            </div>
+          </div>
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div
+          class="collapse navbar-collapse mt-3 mt-lg-0"
+          id="navbarSupportedContent"
+        >
+          <div
+            class="d-flex flex-column flex-md-row align-items-md-center ms-md-auto gap-3 text-muted"
+          >
+            <div>
+              <i class="fa-solid fa-bookmark fa-lg"></i>
+              <span class="d-md-none">Saved Recipes</span>
+            </div>
+            <div>
+              <i class="fa-solid fa-clock-rotate-left fa-lg"></i>
+              <span class="d-md-none">Recent</span>
+            </div>
+            <div>
+              <i class="fa-solid fa-gear fa-lg"></i>
+              <span class="d-md-none">Settings</span>
+            </div>
+            <div style="width: 40px" class="d-flex align-items-center gap-2">
+              <img
+                src="imgs/imgi_1_avatar-4.jpg"
+                class="rounded-circle border border-2 border-warning"
+                alt="avatar"
+              />
+              <span class="d-md-none">Profile</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <main class="py-5">
+      <div class="container-fluid px-5">
+        <div class="row bg-white rounded-5">
+          <div class="col-lg-5 px-0">
+            <div class="img-wrapper position-relative h-100">
+              <div class="bg-white rounded-pill position-absolute mt-4 ms-4">
+                <p class="mb-1 px-3 py-1 fw-semibold">
+                  <i
+                    class="fa-solid fa-star fa-sm"
+                    style="color: rgb(255, 212, 59)"
+                  ></i>
+                  <span id="mealRating">4.9</span>
+                  <small class="text-muted fw-normal" id="mealReviews"
+                    >(512 reviews)</small
+                  >
+                </p>
+              </div>
+              <img
+                class="w-100 h-100 object-fit-cover"
+                id="mealImage"
+                src="imgs/meal-1.jfif"
+                alt="pizza"
+              />
+              <div
+                class="d-flex bg-white rounded-4 position-absolute row pt-3 pb-3 pt-lg-4 pb-lg-2"
+              >
+                <div class="col-4 text-center">
+                  <div>
+                    <i
+                      class="fa-solid fa-clock fa-xl"
+                      style="color: rgb(250, 140, 38)"
+                    ></i>
+                    <p class="text-muted mb-0">Prep time</p>
+                    <p class="fw-bold mb-0 mb-lg-4" id="mealPrepTime">90 min</p>
+                  </div>
+                </div>
+                <div class="col-4 text-center">
+                  <div>
+                    <i
+                      class="fa-solid fa-fire-burner fa-xl"
+                      style="color: rgb(255, 59, 59)"
+                    ></i>
+                    <p class="text-muted mb-0">Cook time</p>
+                    <p class="fw-bold mb-0 mb-lg-4" id="mealCookTime">12 min</p>
+                  </div>
+                </div>
+                <div class="col-4 text-center">
+                  <div>
+                    <i
+                      class="fa-solid fa-users fa-xl"
+                      style="color: rgb(0, 141, 253)"
+                    ></i>
+                    <p class="text-muted mb-0">Servings</p>
+                    <p class="fw-bold mb-0 mb-lg-4" id="mealServings">2 people</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="right-content overflow-y-auto col-lg-7 p-5">
+            <header class="d-flex flex-wrap">
+              <div>
+                <span
+                  class="badge rounded-pill text-bg-success bg-opacity-25 text-success fw-semibold px-2 me-2"
+                  id="mealDifficulty"
+                  >Intermediate</span
+                >
+                <span
+                  class="badge rounded-pill text-bg-primary bg-opacity-25 text-primary fw-semibold px-2"
+                  id="mealNationality"
+                  >Italian</span
+                >
+                <h2 id="mealName" class="fw-bold fs-1 mt-2">
+                  Margherita Pizza
+                </h2>
+                <p class="text-muted fs-5" id="mealDescription">
+                  Classic Italian pizza with fresh mozzarella and basil
+                </p>
+              </div>
+              <div class="header-icon align-self-start d-flex ms-auto gap-2">
+                <i
+                  class="fa-solid fa-bookmark px-4 py-3 rounded-3 d-flex justify-content-center"
+                  style="color: rgb(236, 76, 3)"
+                ></i>
+                <i
+                  class="fa-solid fa-share-nodes px-4 py-3 rounded-3 d-flex justify-content-center"
+                  style="color: rgb(236, 76, 3)"
+                ></i>
+              </div>
+              <div id="mealIsExtended">
+                <div
+                  class="alert w-100 d-flex gap-3 align-items-center bg-danger bg-opacity-10 border-0 border-start border-4 border-danger"
+                >
+                  <i
+                    class="fa-solid fa-triangle-exclamation fa-lg"
+                    style="color: rgb(255, 59, 59)"
+                  ></i>
+                  <div>
+                    <h4 class="fs-6 text-danger mb-0">
+                      Extended Preparation Time
+                    </h4>
+                    <p class="text-danger mb-0">
+                      This recipe requires more than 45 minutes to prepare. Plan
+                      accordingly!
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </header>
+            <main>
+              <ul
+                class="nav nav-tabs d-flex flex-nowrap justify-content-center gap-2 my-3"
+                id="myTab"
+                role="tablist"
+              >
+                <li class="nav-item" role="presentation">
+                  <button
+                    class="nav-btn active fw-semibold d-flex align-items-center"
+                    id="ingredients-tab"
+                    data-bs-toggle="tab"
+                    data-bs-target="#ingredients-tab-pane"
+                    type="button"
+                    role="tab"
+                    aria-controls="ingredients-tab-pane"
+                    aria-selected="true"
+                  >
+                    <i class="fa-solid fa-list-check me-2"></i>
+                    Ingredients
+                  </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                  <button
+                    class="nav-btn fw-semibold d-flex align-items-center"
+                    id="instructions-tab"
+                    data-bs-toggle="tab"
+                    data-bs-target="#instructions-tab-pane"
+                    type="button"
+                    role="tab"
+                    aria-controls="instructions-tab-pane"
+                    aria-selected="false"
+                  >
+                    <i class="fa-solid fa-book-open me-2"></i>
+                    Instructions
+                  </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                  <button
+                    class="nav-btn fw-semibold d-flex align-items-center"
+                    id="nutritions-tab"
+                    data-bs-toggle="tab"
+                    data-bs-target="#nutritions-tab-pane"
+                    type="button"
+                    role="tab"
+                    aria-controls="nutritions-tab-pane"
+                    aria-selected="false"
+                  >
+                    <i class="fa-solid fa-chart-pie me-2"></i>
+                    Nutritions
+                  </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                  <button
+                    class="nav-btn fw-semibold d-flex align-items-center"
+                    id="tips-tab"
+                    data-bs-toggle="tab"
+                    data-bs-target="#tips-tab-pane"
+                    type="button"
+                    role="tab"
+                    aria-controls="tips-tab-pane"
+                    aria-selected="false"
+                  >
+                    <i class="fa-solid fa-lightbulb me-2"></i>
+                   Chef's tips
+                  </button>
+                </li>
+              </ul>
+              <div
+                class="tab-content tab-content-height overflow-y-auto border-bottom border-dark border-opacity-10 pb-3"
+                id="myTabContent"
+              >
+                <div
+                  class="tab-pane fade show active bg-warning bg-opacity-10 p-4 rounded-4"
+                  id="ingredients-tab-pane"
+                  role="tabpanel"
+                  aria-labelledby="ingredients-tab"
+                  tabindex="0"
+                >
+                  <div id="ingredientsList">
+                    <p class="d-flex gap-2 align-items-center">
+                      <span
+                        class="nums-ingredients fw-bold d-flex justify-content-center align-items-center rounded-circle p-2 text-white"
+                        >1</span
+                      >300g pizza dough
+                    </p>
+                    <p class="d-flex gap-2 align-items-center">
+                      <span
+                        class="nums-ingredients fw-bold d-flex justify-content-center align-items-center rounded-circle p-2 text-white"
+                        >2</span
+                      >
+                      200g crushed tomatoes
+                    </p>
+                    <p class="d-flex gap-2 align-items-center">
+                      <span
+                        class="nums-ingredients fw-bold d-flex justify-content-center align-items-center rounded-circle p-2 text-white"
+                        >3</span
+                      >250g fresh mozzarella
+                    </p>
+                    <p class="d-flex gap-2 align-items-center">
+                      <span
+                        class="nums-ingredients fw-bold d-flex justify-content-center align-items-center rounded-circle p-2 text-white"
+                        >4</span
+                      >Fresh basil leaves
+                    </p>
+                    <p class="d-flex gap-2 align-items-center">
+                      <span
+                        class="nums-ingredients fw-bold d-flex justify-content-center align-items-center rounded-circle p-2 text-white"
+                        >5</span
+                      >2 tablespoons olive oil
+                    </p>
+                    <p class="d-flex gap-2 align-items-center">
+                      <span
+                        class="nums-ingredients fw-bold d-flex justify-content-center align-items-center rounded-circle p-2 text-white"
+                        >6</span
+                      >2 cloves garlic, minced
+                    </p>
+                    <p class="d-flex gap-2 align-items-center">
+                      <span
+                        class="nums-ingredients fw-bold d-flex justify-content-center align-items-center rounded-circle p-2 text-white"
+                        >7</span
+                      >Salt and pepper to taste
+                    </p>
+                    <p class="d-flex mb-0 gap-2 align-items-center">
+                      <span
+                        class="nums-ingredients fw-bold d-flex justify-content-center align-items-center rounded-circle p-2 text-white"
+                        >8</span
+                      >Parmesan cheese for topping
+                    </p>
+                  </div>
+                </div>
+                <div
+                  class="tab-pane fade"
+                  id="instructions-tab-pane"
+                  role="tabpanel"
+                  aria-labelledby="instructions-tab"
+                  tabindex="0"
+                >
+                  <div id="instructionsList">
+                    <p class="d-flex gap-3 align-items-center mb-4">
+                      <span
+                        class="nums-instructions fw-bolder d-flex justify-content-center align-items-center rounded-4 fs-5 px-3 py-2 text-white"
+                        >1</span
+                      >Let pizza dough come to room temperature and rest for 1
+                      hour.
+                    </p>
+                    <p class="d-flex gap-3 align-items-center mb-4">
+                      <span
+                        class="nums-instructions fw-bolder d-flex justify-content-center align-items-center rounded-4 fs-5 px-3 py-2 text-white"
+                        >2</span
+                      >Preheat oven to maximum temperature (usually
+                      250°C/480°F).
+                    </p>
+                    <p class="d-flex gap-3 align-items-center mb-4">
+                      <span
+                        class="nums-instructions fw-bolder d-flex justify-content-center align-items-center rounded-4 fs-5 px-3 py-2 text-white"
+                        >3</span
+                      >Mix crushed tomatoes with olive oil, garlic, salt, and
+                      pepper for the sauce.
+                    </p>
+                    <p class="d-flex gap-3 align-items-center mb-4">
+                      <span
+                        class="nums-instructions fw-bolder d-flex justify-content-center align-items-center rounded-4 fs-5 px-3 py-2 text-white"
+                        >4</span
+                      >Roll out dough on a floured surface to desired thickness.
+                    </p>
+                    <p class="d-flex gap-3 align-items-center mb-4">
+                      <span
+                        class="nums-instructions fw-bolder d-flex justify-content-center align-items-center rounded-4 fs-5 px-3 py-2 text-white"
+                        >5</span
+                      >Spread tomato sauce, add torn mozzarella pieces, and
+                      drizzle with olive oil.
+                    </p>
+                    <p class="d-flex gap-3 align-items-center mb-4">
+                      <span
+                        class="nums-instructions fw-bolder d-flex justify-content-center align-items-center rounded-4 fs-5 px-3 py-2 text-white"
+                        >6</span
+                      >Bake for 10-12 minutes until crust is golden. Top with
+                      fresh basil and parmesan.
+                    </p>
+                  </div>
+                </div>
+                <div
+                  class="tab-pane fade overflow-hidden"
+                  id="nutritions-tab-pane"
+                  role="tabpanel"
+                  aria-labelledby="nutritions-tab"
+                  tabindex="0"
+                >
+                  <div class="row g-3" id="nutritionsList">
+                    <div class="col-md-6">
+                      <div
+                        class="d-flex justify-content-between bg-light rounded-3 p-3"
+                      >
+                        <p
+                          class="align-items-center d-flex mb-0 gap-2 fw-semibold"
+                        >
+                          <i
+                            class="fa-solid fa-fire bg-warning-subtle px-3 py-2 rounded-3 d-flex justify-content-center"
+                            style="color: rgb(249, 120, 0)"
+                          ></i>
+                          Calories
+                        </p>
+                        <span class="fw-bold fs-5">580 kcal </span>
+                      </div>
+                    </div>
+                    <div class="col-md-6">
+                      <div
+                        class="d-flex justify-content-between bg-light rounded-3 p-3"
+                      >
+                        <p
+                          class="align-items-center d-flex mb-0 gap-2 fw-semibold"
+                        >
+                          <i
+                            class="fa-solid fa-dumbbell bg-primary-subtle px-3 py-2 rounded-3 d-flex justify-content-center"
+                            style="color: rgb(0, 142, 255)"
+                          ></i>
+                          Protein
+                        </p>
+                        <span class="fw-bold fs-5">24g</span>
+                      </div>
+                    </div>
+                    <div class="col-md-6">
+                      <div
+                        class="d-flex justify-content-between bg-light rounded-3 p-3"
+                      >
+                        <p
+                          class="align-items-center d-flex mb-0 gap-2 fw-semibold"
+                        >
+                          <i
+                            class="fa-solid fa-wheat-awn bg-warning-subtle px-3 py-2 rounded-3 d-flex justify-content-center"
+                            style="color: rgb(207, 135, 48)"
+                          ></i>
+                          Carbohydrates
+                        </p>
+                        <span class="fw-bold fs-5">68g</span>
+                      </div>
+                    </div>
+                    <div class="col-md-6">
+                      <div
+                        class="d-flex justify-content-between bg-light rounded-3 p-3"
+                      >
+                        <p
+                          class="align-items-center d-flex mb-0 gap-2 fw-semibold"
+                        >
+                          <i
+                            class="fa-solid fa-droplet bg-danger-subtle px-3 py-2 rounded-3 d-flex justify-content-center"
+                            style="color: rgb(255, 0, 0)"
+                          ></i>
+                          Fat
+                        </p>
+                        <span class="fw-bold fs-5">22g</span>
+                      </div>
+                    </div>
+                    <div class="col-md-6">
+                      <div
+                        class="d-flex justify-content-between bg-light rounded-3 p-3"
+                      >
+                        <p
+                          class="align-items-center d-flex mb-0 gap-2 fw-semibold"
+                        >
+                          <i
+                            class="fa-solid fa-seedling bg-success-subtle px-3 py-2 rounded-3 d-flex justify-content-center"
+                            style="color: rgb(22, 189, 3)"
+                          ></i>
+                          Fiber
+                        </p>
+                        <span class="fw-bold fs-5">4g</span>
+                      </div>
+                    </div>
+                    <div class="col-md-6">
+                      <div
+                        class="d-flex justify-content-between bg-light rounded-3 p-3"
+                      >
+                        <p
+                          class="align-items-center d-flex mb-0 gap-2 fw-semibold"
+                        >
+                          <i
+                            class="fa-solid fa-cube bg-danger bg-opacity-10 px-3 py-2 rounded-3 d-flex justify-content-center"
+                            style="color: rgb(247, 98, 225)"
+                          ></i>
+                          Sodium
+                        </p>
+                        <span class="fw-bold fs-5">920mg</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div
+                  class="tab-pane fade"
+                  id="tips-tab-pane"
+                  role="tabpanel"
+                  aria-labelledby="tips-tab"
+                  tabindex="0"
+                >
+                  <div id="tipsList">
+                    <div
+                      class="alert w-100 d-flex gap-3 align-items-center bg-warning bg-opacity-10 border-0 border-start border-4 border-warning"
+                    >
+                      <i
+                        class="fa-solid fa-circle-check"
+                        style="color: rgb(255, 144, 52)"
+                      ></i>
+                      <p class="mb-0">Use a pizza stone for crispier crust</p>
+                    </div>
+                    <div
+                      class="alert w-100 d-flex gap-3 align-items-center bg-warning bg-opacity-10 border-0 border-start border-4 border-warning"
+                    >
+                      <i
+                        class="fa-solid fa-circle-check"
+                        style="color: rgb(255, 144, 52)"
+                      ></i>
+                      <p class="mb-0">
+                        Don't overload with toppings - less is more
+                      </p>
+                    </div>
+                    <div
+                      class="alert w-100 d-flex gap-3 align-items-center bg-warning bg-opacity-10 border-0 border-start border-4 border-warning"
+                    >
+                      <i
+                        class="fa-solid fa-circle-check"
+                        style="color: rgb(255, 144, 52)"
+                      ></i>
+                      <p class="mb-0">
+                        Add basil after baking to keep it fresh
+                      </p>
+                    </div>
+                    <div
+                      class="alert w-100 d-flex gap-3 align-items-center bg-warning bg-opacity-10 border-0 border-start border-4 border-warning"
+                    >
+                      <i
+                        class="fa-solid fa-circle-check"
+                        style="color: rgb(255, 144, 52)"
+                      ></i>
+                      <p class="mb-0">
+                        Let dough rest properly for best texture
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <button
+                onclick="generateRandomIndex()"
+                type="button"
+                class="btn main-btn rounded-3 mt-4 shadow text-white fw-semibold px-3 py-2"
+              >
+                <i class="fa-solid fa-rotate fa-sm"></i> Try Another Recipe
+              </button>
+            </main>
+          </div>
+        </div>
+      </div>
+    </main>
+    <script src="./js/index.js"></script>
+    <script src="./js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

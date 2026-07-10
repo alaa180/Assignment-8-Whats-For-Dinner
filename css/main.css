@@ -1,0 +1,125 @@
+@media (max-width: 992px) {
+  #mealImage {
+    border-top-left-radius: 30px;
+    border-top-right-radius: 30px;
+  }
+}
+@media (min-width: 993px) {
+  #mealImage {
+    border-top-left-radius: 30px;
+    border-bottom-left-radius: 30px;
+  }
+}
+* {
+  box-sizing: border-box;
+}
+.main-color {
+  background-color: #ff5508;
+}
+img {
+  max-width: 100%;
+}
+nav i:hover,
+nav img:hover {
+  color: #ff5508;
+  cursor: pointer;
+}
+body > main {
+  background-color: antiquewhite;
+}
+.img-wrapper div:nth-of-type(2) {
+  left: 20px;
+  right: 20px;
+  bottom: 20px;
+}
+.header-icon i {
+  background-color: antiquewhite;
+}
+.header-icon i:hover {
+  background-color: rgb(250, 221, 183);
+}
+.right-content {
+  max-height: 130vh;
+}
+.tab-content-height {
+  max-height: 66vh;
+}
+.right-content::-webkit-scrollbar,
+.tab-content-height::-webkit-scrollbar {
+  width: 6px;
+}
+.right-content::-webkit-scrollbar-thumb,
+.tab-content-height::-webkit-scrollbar-thumb {
+  transition: 0.4s;
+  background-color: #fedcd3;
+  border-radius: 20px;
+  -webkit-border-radius: 20px;
+  -moz-border-radius: 20px;
+  -ms-border-radius: 20px;
+  -o-border-radius: 20px;
+  -webkit-transition: 0.4s;
+  -moz-transition: 0.4s;
+  -ms-transition: 0.4s;
+  -o-transition: 0.4s;
+}
+.right-content::-webkit-scrollbar-thumb:hover,
+.tab-content-height::-webkit-scrollbar-thumb:hover {
+  background-color: #b403006b;
+}
+.nav-btn {
+  background-color: white;
+  display: block;
+  padding: var(--bs-nav-link-padding-y) var(--bs-nav-link-padding-x);
+  border: none;
+  color: gray;
+  transition:
+    color 0.15s ease-in-out,
+    background-color 0.15s ease-in-out,
+    border-color 0.15s ease-in-out;
+  -webkit-transition:
+    color 0.15s ease-in-out,
+    background-color 0.15s ease-in-out,
+    border-color 0.15s ease-in-out;
+  -moz-transition:
+    color 0.15s ease-in-out,
+    background-color 0.15s ease-in-out,
+    border-color 0.15s ease-in-out;
+  -ms-transition:
+    color 0.15s ease-in-out,
+    background-color 0.15s ease-in-out,
+    border-color 0.15s ease-in-out;
+  -o-transition:
+    color 0.15s ease-in-out,
+    background-color 0.15s ease-in-out,
+    border-color 0.15s ease-in-out;
+}
+.nav-btn.active {
+  color: #ff5508;
+  border-bottom: 2px solid #ff5508;
+  margin-bottom: 16px;
+}
+.nums-ingredients {
+  font-size: 12px;
+  width: 20px;
+  height: 20px;
+  background-color: #ff5508;
+}
+.nums-instructions {
+  background-color: #ff5508;
+}
+.main-btn {
+  background: linear-gradient(to right, #ff6a00, #ff2e13);
+  transition: transform 0.4s ease;
+  -webkit-transition: transform 0.4s ease;
+  -moz-transition: transform 0.4s ease;
+  -ms-transition: transform 0.4s ease;
+  -o-transition: transform 0.4s ease;
+}
+.main-btn:hover {
+  background-color: #ff2e13;
+  transform: scale(1.07);
+  -webkit-transform: scale(1.07);
+  -moz-transform: scale(1.07);
+  -ms-transform: scale(1.07);
+  -o-transform: scale(1.07);
+}
