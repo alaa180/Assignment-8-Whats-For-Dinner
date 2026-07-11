@@ -1,7 +1,15 @@
-@media (max-width: 992px) {
+@media (max-width: 991px) {
   #mealImage {
     border-top-left-radius: 30px;
     border-top-right-radius: 30px;
+  }
+  .img-wrapper img {
+    height: 400px !important;
+  }
+}
+@media (max-width: 576px) {
+  li button{
+    font-size: 12px;
   }
 }
 @media (min-width: 993px) {
@@ -9,12 +17,16 @@
     border-top-left-radius: 30px;
     border-bottom-left-radius: 30px;
   }
+  .right-content {
+    overflow-y: auto;
+  }
 }
+/* css variables */
 * {
   box-sizing: border-box;
 }
 .main-color {
-  background-color: #ff5508;
+  background-color: #fa6622;
 }
 img {
   max-width: 100%;
@@ -24,8 +36,15 @@ nav img:hover {
   color: #ff5508;
   cursor: pointer;
 }
+.navbar-toggler:focus {
+    box-shadow: none;
+    outline: none;
+}
 body > main {
-  background-color: antiquewhite;
+  background-color: rgb(254, 247, 238);
+}
+.img-wrapper {
+  min-height: 100%;
 }
 .img-wrapper div:nth-of-type(2) {
   left: 20px;

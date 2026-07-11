@@ -11,8 +11,8 @@
   </head>
   <body>
     <nav class="navbar navbar-expand-md navbar-light bg-white shadow-sm">
-      <div class="container-fluid mx-3 d-sm-flex justify-content-between">
-        <a class="navbar-brand">
+      <div class="container-fluid px-2 px-sm-3 d-flex justify-content-between">
+        <a class="navbar-brand" href="#">
           <div class="d-flex gap-3">
             <span
               style="height: 40px; width: 40px"
@@ -29,7 +29,7 @@
           </div>
         </a>
         <button
-          class="navbar-toggler border-0"
+          class="navbar-toggler border-0 p-1"
           type="button"
           data-bs-toggle="collapse"
           data-bs-target="#navbarSupportedContent"
@@ -37,7 +37,7 @@
           aria-expanded="false"
           aria-label="Toggle navigation"
         >
-          <span class="navbar-toggler-icon fs-6"></span>
+          <span class="navbar-toggler-icon"></span>
         </button>
         <div
           class="collapse navbar-collapse mt-3 mt-lg-0"
@@ -70,10 +70,10 @@
         </div>
       </div>
     </nav>
-    <main class="py-5">
-      <div class="container-fluid px-5">
+    <main class="py-4">
+      <div class="container-fluid px-4 px-sm-5">
         <div class="row bg-white rounded-5">
-          <div class="col-lg-5 px-0">
+          <div class="col-12 col-lg-5 px-0">
             <div class="img-wrapper position-relative h-100">
               <div class="bg-white rounded-pill position-absolute mt-4 ms-4">
                 <p class="mb-1 px-3 py-1 fw-semibold">
@@ -88,18 +88,18 @@
                 </p>
               </div>
               <img
-                class="w-100 h-100 object-fit-cover"
+                class="w-100 h-100 object-fit-cover "
                 id="mealImage"
                 src="imgs/meal-1.jfif"
                 alt="pizza"
               />
               <div
-                class="d-flex bg-white rounded-4 position-absolute row pt-3 pb-3 pt-lg-4 pb-lg-2"
+                class="d-flex bg-white rounded-4 position-absolute row py-3 pt-lg-4 pb-lg-2"
               >
                 <div class="col-4 text-center">
                   <div>
                     <i
-                      class="fa-solid fa-clock fa-xl"
+                      class="fa-solid fa-clock fa-lg"
                       style="color: rgb(250, 140, 38)"
                     ></i>
                     <p class="text-muted mb-0">Prep time</p>
@@ -109,7 +109,7 @@
                 <div class="col-4 text-center">
                   <div>
                     <i
-                      class="fa-solid fa-fire-burner fa-xl"
+                      class="fa-solid fa-fire-burner fa-lg"
                       style="color: rgb(255, 59, 59)"
                     ></i>
                     <p class="text-muted mb-0">Cook time</p>
@@ -119,7 +119,7 @@
                 <div class="col-4 text-center">
                   <div>
                     <i
-                      class="fa-solid fa-users fa-xl"
+                      class="fa-solid fa-users fa-lg"
                       style="color: rgb(0, 141, 253)"
                     ></i>
                     <p class="text-muted mb-0">Servings</p>
@@ -131,7 +131,7 @@
               </div>
             </div>
           </div>
-          <div class="right-content overflow-y-auto col-lg-7 p-5">
+          <div class="right-content col-lg-7 p-4 p-lg-5">
             <header class="d-flex flex-wrap">
               <div>
                 <span
@@ -151,7 +151,7 @@
                   Classic Italian pizza with fresh mozzarella and basil
                 </p>
               </div>
-              <div class="header-icon align-self-start d-flex ms-auto gap-2">
+              <div class="header-icon align-self-sm-start d-flex ms-auto mb-3 gap-2">
                 <i
                   class="fa-solid fa-bookmark px-4 py-3 rounded-3 d-flex justify-content-center"
                   style="color: rgb(236, 76, 3)"
@@ -183,13 +183,13 @@
             </header>
             <main>
               <ul
-                class="nav nav-tabs d-flex flex-nowrap justify-content-center gap-2 my-3"
+                class="nav nav-tabs d-flex flex-nowrap justify-content-center gap-lg-2 my-3"
                 id="myTab"
                 role="tablist"
               >
                 <li class="nav-item" role="presentation">
                   <button
-                    class="nav-btn active fw-semibold d-flex align-items-center"
+                    class="nav-btn active fw-semibold d-flex align-items-center px-0 px-sm-3"
                     id="ingredients-tab"
                     data-bs-toggle="tab"
                     data-bs-target="#ingredients-tab-pane"
@@ -198,13 +198,13 @@
                     aria-controls="ingredients-tab-pane"
                     aria-selected="true"
                   >
-                    <i class="fa-solid fa-list-check me-2"></i>
+                    <i class="fa-solid fa-list-check me-sm-2"></i>
                     Ingredients
                   </button>
                 </li>
                 <li class="nav-item" role="presentation">
                   <button
-                    class="nav-btn fw-semibold d-flex align-items-center"
+                    class="nav-btn fw-semibold d-flex align-items-center px-0 px-sm-3"
                     id="instructions-tab"
                     data-bs-toggle="tab"
                     data-bs-target="#instructions-tab-pane"
@@ -213,13 +213,13 @@
                     aria-controls="instructions-tab-pane"
                     aria-selected="false"
                   >
-                    <i class="fa-solid fa-book-open me-2"></i>
+                    <i class="fa-solid fa-book-open me-sm-2"></i>
                     Instructions
                   </button>
                 </li>
                 <li class="nav-item" role="presentation">
                   <button
-                    class="nav-btn fw-semibold d-flex align-items-center"
+                    class="nav-btn fw-semibold d-flex align-items-center px-0 px-sm-3"
                     id="nutritions-tab"
                     data-bs-toggle="tab"
                     data-bs-target="#nutritions-tab-pane"
@@ -228,13 +228,13 @@
                     aria-controls="nutritions-tab-pane"
                     aria-selected="false"
                   >
-                    <i class="fa-solid fa-chart-pie me-2"></i>
+                    <i class="fa-solid fa-chart-pie me-sm-2"></i>
                     Nutritions
                   </button>
                 </li>
                 <li class="nav-item" role="presentation">
                   <button
-                    class="nav-btn fw-semibold d-flex align-items-center"
+                    class="nav-btn fw-semibold d-flex align-items-center px-0 px-sm-3"
                     id="tips-tab"
                     data-bs-toggle="tab"
                     data-bs-target="#tips-tab-pane"
@@ -243,7 +243,7 @@
                     aria-controls="tips-tab-pane"
                     aria-selected="false"
                   >
-                    <i class="fa-solid fa-lightbulb me-2"></i>
+                    <i class="fa-solid fa-lightbulb me-sm-2"></i>
                     Chef's tips
                   </button>
                 </li>
